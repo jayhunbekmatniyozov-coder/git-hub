@@ -1,0 +1,60 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+form {
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.75);
+  -webkit-box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.75);
+}
+
+input {
+  width: 400px;
+  margin-bottom: 15px;
+  padding: 15px;
+  outline: none;
+  border-radius: 10px;
+  background-color: #f5f6fa;
+  font-style: italic;
+}
+
+button {
+  background-color: #5b53db;
+  padding: 10px;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+#cards {
+  margin-top: 50px;
+  display: flex;
+  column-gap: 30px;
+}
+
+.profil {
+  width: 300px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.75);
+  -webkit-box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.75);
+}
+
+.profil img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
